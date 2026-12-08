@@ -1,15 +1,21 @@
 # Hiccup-za/homebrew-tap
 
-Homebrew casks for [Port](https://github.com/Hiccup-za/port-releases): every port open on your
-Mac, and what it's from, in the menu bar.
+Homebrew casks for Durable Quality's macOS apps.
 
 ```bash
-brew install --cask hiccup-za/tap/port
+brew install --cask hiccup-za/tap/<cask>
 ```
 
-| Cask   | App  | Needs        |
-| ------ | ---- | ------------ |
-| `port` | Port | macOS 14 or later |
+## Casks
 
-Port's release workflow writes `Casks/port.rb` on each release, so edits made here by hand are
-overwritten. Report problems in [port-releases](https://github.com/Hiccup-za/port-releases/issues).
+| Cask   | Repo                                                | What it does                                               | Needs             |
+| ------ | -------------------------------------------------- | ---------------------------------------------------------- | ----------------- |
+| `port` | [Port](https://github.com/Hiccup-za/port-releases) | Lists every listening port on your Mac | macOS 14 or later |
+
+## Contributing
+
+This tap doesn't accept pull requests. Each app's release workflow updates its cask.
+
+## Problems
+
+Report problems with an app or its cask in that app's releases repo, linked in the table above.
